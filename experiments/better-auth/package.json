@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@better-auth/passkey": "1.7.3",
-    "better-auth": "1.7.3"
+    "better-auth": "1.7.30"
   },
   "devDependencies": {
     "esbuild": "0.28.1",
